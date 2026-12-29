@@ -1,10 +1,10 @@
 # Crownhold
 
-A small online RPG for a few friends. Alpha 0.1, for Windows.
+A small online RPG for a few friends. Alpha 0.10.2, for Windows.
 
-**[Download the game (604 MB)](https://github.com/jasserhmidi/crownhold/releases/latest/download/Crownhold.zip)**
+**[Download the game (three zips, about 4 GB)](https://github.com/jasserhmidi/crownhold/releases/latest)**
 
-1. Download the zip and unzip it.
+1. Download all three zips and unpack them into the same place. They make one folder called `Crownhold`.
 2. Double-click `Crownhold.exe`. If Windows says it protected your PC, press **More info**, then **Run anyway**. It says that because the game isn't signed.
 3. Press **Play on this computer** to play alone, or **Join a friend's world** to play together.
 
@@ -29,4 +29,4 @@ The one who keeps the world joins the same way, with the address `127.0.0.1`.
 
 All heroes are saved in the `world` folder beside the server file. Copy it somewhere safe now and then.
 
-The keys and the chat words are in `How to play.txt`, inside the zip.
+The keys and the chat words are in `How to play.txt`, in the game's folder.
