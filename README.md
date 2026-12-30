@@ -1,12 +1,14 @@
 # Crownhold
 
-A small online RPG for a few friends. Alpha 0.10.2, for Windows.
+A small online RPG for a few friends, for Windows.
 
-**[Download the game (three zips, about 4 GB)](https://github.com/jasserhmidi/crownhold/releases/latest)**
+**[Download the launcher](https://github.com/jasserhmidi/crownhold/releases/latest/download/Crownhold.Launcher.exe)** (12 MB)
 
-1. Download all three zips and unpack them into the same place. They make one folder called `Crownhold`.
-2. Double-click `Crownhold.exe`. If Windows says it protected your PC, press **More info**, then **Run anyway**. It says that because the game isn't signed.
-3. Press **Play on this computer** to play alone, or **Join a friend's world** to play together.
+1. Put it into an empty folder on a disk with 12 GB free (half of that is only needed while it installs), or into the folder of the game if you have it already.
+2. Start it. If Windows says it protected your PC, press **More info**, then **Run anyway**. It says that because the launcher isn't signed by a company.
+3. Press **INSTALL** or **UPDATE**, and then **PLAY**. From then on it only fetches what has changed.
+
+If you have alpha 0.10.2 from the zip files, put the launcher beside `Crownhold.exe`. It keeps what you have and fetches the rest.
 
 ## Playing together over the internet
 
@@ -22,11 +24,11 @@ Everyone installs [Radmin VPN](https://www.radmin-vpn.com/), which is free. One 
 **Everyone else**
 
 1. In Radmin VPN, press **Join network** and type the name and the password.
-2. In the game, press **Join a friend's world**, then **I'm new here: make an account**.
+2. Start the game with the launcher and press **Join a friend's world**, then **I'm new here: make an account**.
 3. Type the address that starts with 26, then your email and a password you use nowhere else.
 
 The one who keeps the world joins the same way, with the address `127.0.0.1`.
 
-All heroes are saved in the `world` folder beside the server file. Copy it somewhere safe now and then.
+All heroes are saved in the `world` folder beside the server file. An update never touches it. Copy it somewhere safe now and then.
 
 The keys and the chat words are in `How to play.txt`, in the game's folder.
