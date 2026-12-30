@@ -1,0 +1,11 @@
+// What the launcher shows around the news. Change it, save it, and everybody sees it within a few minutes.
+// Lines that begin with // are only for you.
+
+// The picture behind everything. Best is 1600 x 900 or a bit more, png or jpg.
+background: pictures/background.jpg
+
+// A short message in a red box, for example when the world is closed. Leave it empty and there is no box.
+message:
+
+// Up to six links on the left: the word, a bar, the address (it must begin with https://)
+link: How to play and all versions | https://github.com/jasserhmidi/crownhold
