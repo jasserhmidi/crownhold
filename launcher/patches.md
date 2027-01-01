@@ -1,5 +1,19 @@
 <!-- One "# " for every version, the newest first. "date:" below it, then an empty line and the changes. -->
 
+# Alpha 0.11.1
+date: 2027-01-01
+
+## New
+- Point at a quest circle on the map, and it tells you which quest it is, what you still need, and which enemies to hunt for it.
+- To throw something away, pull it out of your bag and let go over the world. The game asks you once before it is gone. Your home stone stays with you.
+
+## Changed
+- It rains much less. Most of the day is sunny now.
+- Longtooths are as large as tigers, and they roar like big cats.
+
+## Good to know
+- Everybody needs this version, and so does whoever keeps a world.
+
 # Alpha 0.11
 date: 2026-12-30
 

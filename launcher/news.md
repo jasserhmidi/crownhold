@@ -9,6 +9,18 @@ Then an empty line, and the text. "## " makes a heading, "- " a point, **two sta
 The launcher shows the first three at the top in turns, and three more below.
 -->
 
+# More sun, bigger cats
+date: 2027-01-01
+tag: Update
+picture: pictures/background.jpg
+short: A small update. It rains less, the longtooths have grown, and the map tells you what each quest circle is for.
+
+It rained far too often. Most days are sunny now.
+
+The longtooths near Wolfden and up in the Rimeland are as large as tigers now, and they sound like it.
+
+On the map, point at a quest circle to see which quest it belongs to and what to hunt there. And if your bag is full of junk, pull it out, let go over the world, and say yes.
+
 # The Auction House opens its doors
 date: 2026-12-30
 tag: Update
