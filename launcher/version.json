@@ -2,9 +2,9 @@
  "version": "alpha-0.11.1",
  "date": "2027-01-01",
  "list": "https://github.com/jasserhmidi/crownhold/releases/download/alpha-0.11.1/Crownhold-alpha-0.11.1.list",
- "sha256": "47cb1a1735d7cdc729dccb57edd79a49b9c5b37c11fc61967a453e8e0cb5e78f",
- "bytes": 4960528490,
- "fetch": 4053041334,
+ "sha256": "80a0c38e7d0d4c676e829182290c75a31f59cb68b27de1d027c9b342339a0b58",
+ "bytes": 4948168298,
+ "fetch": 4048171414,
  "older": [
   {
    "version": "alpha-0.11",
