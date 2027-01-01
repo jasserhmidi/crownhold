@@ -1,11 +1,16 @@
 {
- "version": "alpha-0.11",
- "date": "2026-12-30",
- "list": "https://github.com/jasserhmidi/crownhold/releases/download/alpha-0.11/Crownhold-alpha-0.11.list",
- "sha256": "02710de65a62a4f8a1e5c8bfe6f9e108bcdb1017a9138d6e77e2d9a318b1a39a",
- "bytes": 4948021378,
- "fetch": 4048040422,
+ "version": "alpha-0.11.1",
+ "date": "2027-01-01",
+ "list": "https://github.com/jasserhmidi/crownhold/releases/download/alpha-0.11.1/Crownhold-alpha-0.11.1.list",
+ "sha256": "47cb1a1735d7cdc729dccb57edd79a49b9c5b37c11fc61967a453e8e0cb5e78f",
+ "bytes": 4960528490,
+ "fetch": 4053041334,
  "older": [
+  {
+   "version": "alpha-0.11",
+   "list": "https://github.com/jasserhmidi/crownhold/releases/download/alpha-0.11/Crownhold-alpha-0.11.list",
+   "sha256": "02710de65a62a4f8a1e5c8bfe6f9e108bcdb1017a9138d6e77e2d9a318b1a39a"
+  },
   {
    "version": "alpha-0.10.2",
    "list": "https://github.com/jasserhmidi/crownhold/releases/download/alpha-0.11/Crownhold-alpha-0.10.2.list",
@@ -33,7 +38,7 @@
  },
  "launcher": {
   "version": "1.0.0",
-  "url": "https://github.com/jasserhmidi/crownhold/releases/download/alpha-0.11/Crownhold.Launcher.exe",
+  "url": "https://github.com/jasserhmidi/crownhold/releases/download/alpha-0.11.1/Crownhold.Launcher.exe",
   "sha256": "44678736d1a0248a42c2131a4d3ce99337989b5267ff7b6b275e7a6d226dd094"
  }
 }
